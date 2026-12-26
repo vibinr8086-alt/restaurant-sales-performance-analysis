@@ -1,26 +1,21 @@
-# Restaurant Sales Performance Analysis (Excel)
+# Restaurant Sales Performance Analysis
 
-This repository contains the source restaurant sales workbook and the Excel analysis workbook.
+An Excel project exploring sales volume, product performance, payment recording, and transaction patterns from the supplied restaurant sales workbook.
 
-## Files
+## Project files
 
-- `Restaurant_sales_data.xlsx` — source sales data used for the project.
-- `SALES PERFORMANCE ANALYSIS ON EXCEL.xlsx` — Excel workbook containing the sales analysis.
+- `Restaurant_sales_data.xlsx` — source workbook.
+- `SALES PERFORMANCE ANALYSIS ON EXCEL.xlsx` — analysis workbook.
 
-## Project overview
+## Reported results
 
-The analysis covers 1,000 sales records. The project work included cleaning and transforming the records, handling 107 missing payment-type values, and checking for duplicate transactions. The analysis workbook was used to summarize sales and product performance.
+- 1,000 sales records.
+- Gross revenue: ₹275,230.
+- Sandwich sales: ₹65,820, the highest reported product revenue.
+- 107 transactions have no recorded payment type, associated with ₹31,240 of sales.
 
-## Reported findings
+These are descriptive sales measures. Gross revenue is not profit, and missing payment records should not be recoded as a payment method without evidence.
 
-- Gross revenue: ₹275,230
-- Top-performing product: Sandwich, with ₹65,820 in sales
-- Sales with unrecorded payment details: ₹31,240
+## How to review
 
-## Dashboard and methods
-
-The project uses Excel analysis and a two-page interactive Power BI dashboard. The dashboard model uses a Star Schema with Date, Product, and Shift dimensions and includes 10 DAX measures. Power Query was used for data cleaning and transformation.
-
-## Reproducibility
-
-Open the source workbook to review the sales records, then open the analysis workbook to explore the analysis. Figures above reflect the project findings supplied for this repository.
+Open the source workbook and analysis workbook in Microsoft Excel. Verify workbook formulas and source paths after download.
